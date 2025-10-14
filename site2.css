@@ -1,0 +1,138 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  transition: all 0.3s ease;
+}
+
+section, .container, table, form {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+.logo{
+border-radius: 50%;
+  width: 120px; 
+  height: auto; 
+  margin-right: 10px; 
+  vertical-align: middle;
+}
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #29386b;
+  color: #f0fdf4;
+  line-height: 1.6;
+}
+
+:root {
+ 
+  --primary: #ffffff;    
+  --accent: #ff9a9a;    
+  --bg: #f9fafb;         
+  --text: #1f2937;       
+  --light: #ffffff;      
+  --shadow: rgba(0, 0, 0, 0.1);
+}
+.botao-site {
+  display: inline-block;
+  background-color: #1e3a8a;
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.botao-site:hover {
+  background-color: #274ac7;
+}
+
+.botao-comprar {
+  display: inline-block;
+  background-color: #1e3a8a;
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.botao-comprar:hover {
+  background-color: #274ac7;
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  background: #000000;
+  padding: 1rem;
+  border-bottom: 1px solid #eee;
+}
+.nav a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+.nav a:hover {
+  color: var(--accent);
+}
+header.hero {
+  color: white;
+  text-align: center;
+  padding: 4rem 1rem;
+  box-shadow: 0 2px 8px var(--shadow);
+}
+
+header.hero a.btn--ghost {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+}
+header.hero a.btn--ghost:hover {
+  background: white;
+  color: var(--primary);
+}
+
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  background: var(--light);
+  padding: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.nav a {
+  text-decoration: none;
+  color: var(--primary);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+.nav a:hover {
+  color: var(--accent);
+}
+
+
+
+
+body.compre {
+  --primary: #7c3aed;
+  --accent: #c084fc;
+  --bg: #faf5ff;
+}
